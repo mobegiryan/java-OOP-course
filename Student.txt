@@ -1,0 +1,6 @@
+public class student{
+    static string course_name ="OOP";
+    string name = "ryan";
+    int student_id = 1234;
+    string 
+}

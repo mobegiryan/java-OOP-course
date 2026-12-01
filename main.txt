@@ -1,0 +1,10 @@
+public class main{
+    public static void(string[] args){
+        Student std1 = new Student();
+        std1.getAdm();
+
+        //scanner scanner = new scanner(system.in);
+        //string name = scanner.nextline();
+
+    }
+}
